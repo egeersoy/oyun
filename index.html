@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Oda Prototipi</title>
+  <link rel="stylesheet" href="./style.css" />
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="overlay">
+    <div class="panel">
+      <h1>Başlamak İçin Tıkla</h1>
+      <ul>
+        <li><strong>W A S D:</strong> Hareket</li>
+        <li><strong>Fare:</strong> Bakış</li>
+        <li><strong>Shift:</strong> Koşma</li>
+        <li><strong>C:</strong> Eğilme (Aç / Kapa)</li>
+        <li><strong>Space:</strong> Zıplama</li>
+        <li><strong>ESC:</strong> Fareyi serbest bırak</li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="crosshair"></div>
+  <div id="hud">Durum: Ayakta</div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
